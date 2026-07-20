@@ -13,3 +13,4 @@ COACHTECH 教材 Tutorial 9-1「Laravel基礎ハンズオン」で作成した�
 - 
 
 ## 動作確認
+ブラウザで確認
